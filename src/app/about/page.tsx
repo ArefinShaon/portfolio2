@@ -15,14 +15,18 @@ const About: NextPage = () => {
               <div className="row">
                 <div className="about-text padd-15">
                   <h2>
-                    I am Your name a <span>Your Expertise</span>
+                    I am Arefin Joarder, an AI-Powered Full Stack Developer.
                   </h2>
                   <p>
-                    Hi! My name is Your Name. I am a your expertise, and I am
-                    very passionate and dedicated to my work. With 1 years
-                    experience as a your expertise, I have acquired the skills and
-                    knowledge necessary to make your project a success. I enjoy
-                    every step of the design process, from discussion and
+                    Hi! My name is Arefin Joarder. I am an AI-Powered Full Stack
+                    Developer and a recent graduate in Electronics and
+                    Communication Engineering. I am very passionate and
+                    dedicated to my work, with practical experience across the
+                    MERN stack, Machine Learning, and embedded systems. I have
+                    acquired the skills and knowledge necessary to make your
+                    project a success, including proficiency in YOLOv8, React,
+                    Next.js, and Node.js. I enjoy every step of the development
+                    process, from problem-solving and system design to team
                     collaboration.
                   </p>
                 </div>
@@ -32,27 +36,27 @@ const About: NextPage = () => {
                   <div className="row">
                     <div className="info-item padd-15">
                       <p>
-                        Website : <span>www.urfolio.vercel.app</span>
+                        Website : <span>https://arefindev.vercel.app/</span>
                       </p>
                     </div>
                     <div className="info-item padd-15">
                       <p>
-                        Email : <span>your@email.com</span>
+                        Email : <span>arefinshaon99@gmail.com</span>
                       </p>
                     </div>
                     <div className="info-item padd-15">
                       <p>
-                        Degree : <span>SSC</span>
+                        Degree : <span>BSc Engineering in ECE</span>
                       </p>
                     </div>
                     <div className="info-item padd-15">
                       <p>
-                        Phone : <span>+99 ********</span>
+                        Phone : <span>+8801324219004</span>
                       </p>
                     </div>
                     <div className="info-item padd-15">
                       <p>
-                        City : <span>Your City</span>
+                        City : <span>Dhaka</span>
                       </p>
                     </div>
                     <div className="info-item padd-15">
@@ -64,12 +68,15 @@ const About: NextPage = () => {
                   <div className="row">
                     <div className="buttons padd-15">
                       <a
-                        href="/assets/docs/resume.pdf"
-                        target="_target"
+                        href="/docs/arefin_resume.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="btn"
+                        download
                       >
                         Download CV
                       </a>
+
                       <a
                         href="#contact"
                         data-section-index={0}
@@ -80,7 +87,7 @@ const About: NextPage = () => {
                     </div>
                   </div>
                 </div>
-                <div className="skills padd-15">
+                {/* <div className="skills padd-15">
                   <div className="row">
                     <div className="skill-item padd-15">
                       <h5>Html5</h5>
@@ -92,19 +99,78 @@ const About: NextPage = () => {
                     <div className="skill-item padd-15">
                       <h5>Css3</h5>
                       <div className="progress">
-                        <div className="progress-in" style={{ width: "60%" }} />
-                        <div className="skill-percent">60%</div>
+                        <div className="progress-in" style={{ width: "75%" }} />
+                        <div className="skill-percent">75%</div>
                       </div>
                     </div>
                     <div className="skill-item padd-15">
                       <h5>Javascript</h5>
                       <div className="progress">
-                        <div className="progress-in" style={{ width: "50%" }} />
-                        <div className="skill-percent">50%</div>
+                        <div className="progress-in" style={{ width: "80%" }} />
+                        <div className="skill-percent">80%</div>
                       </div>
                     </div>
                     <div className="skill-item padd-15">
-                      <h5>Bootstrap</h5>
+                      <h5>React</h5>
+                      <div className="progress">
+                        <div className="progress-in" style={{ width: "70%" }} />
+                        <div className="skill-percent">70%</div>
+                      </div>
+                    </div>
+                  </div>
+                </div> */}
+                <div className="skills padd-15">
+                  <div className="row">
+                    <div className="skill-item padd-15">
+                      <h5>Html5</h5>
+                      <div className="progress">
+                        <div className="progress-in" style={{ width: "80%" }} />
+                        <div className="skill-percent">80%</div>
+                      </div>
+                    </div>
+
+                    <div className="skill-item padd-15">
+                      <h5>Css3</h5>
+                      <div className="progress">
+                        <div className="progress-in" style={{ width: "75%" }} />
+                        <div className="skill-percent">75%</div>
+                      </div>
+                    </div>
+
+                    <div className="skill-item padd-15">
+                      <h5>Javascript</h5>
+                      <div className="progress">
+                        <div className="progress-in" style={{ width: "80%" }} />
+                        <div className="skill-percent">80%</div>
+                      </div>
+                    </div>
+
+                    <div className="skill-item padd-15">
+                      <h5>React & Next.Js</h5>
+                      <div className="progress">
+                        <div className="progress-in" style={{ width: "70%" }} />
+                        <div className="skill-percent">70%</div>
+                      </div>
+                    </div>
+
+                    <div className="skill-item padd-15">
+                      <h5>MySQL</h5>
+                      <div className="progress">
+                        <div className="progress-in" style={{ width: "65%" }} />
+                        <div className="skill-percent">65%</div>
+                      </div>
+                    </div>
+
+                    <div className="skill-item padd-15">
+                      <h5>Python</h5>
+                      <div className="progress">
+                        <div className="progress-in" style={{ width: "70%" }} />
+                        <div className="skill-percent">70%</div>
+                      </div>
+                    </div>
+
+                    <div className="skill-item padd-15">
+                      <h5>Machine Learning</h5>
                       <div className="progress">
                         <div className="progress-in" style={{ width: "70%" }} />
                         <div className="skill-percent">70%</div>
@@ -123,15 +189,16 @@ const About: NextPage = () => {
                         <div className="timeline-item">
                           <div className="circle-dot" />
                           <h6 className="timeline-date">
-                            <i className="fa fa-calendar" /> 2020 to Present
+                            <i className="fa fa-calendar" /> 2020 to 2025
                           </h6>
                           <h4 className="timeline-title">
-                            Self Taught (Programming)
+                            B.Sc in Electronics and Communication Engineering
+                            (ECE)
                           </h4>
                           <p className="timeline-text">
-                            Since 2020 I started to learn Programming. I have
-                            learn Html, Css, Sass, JavaScript, Bootstrap. Now I
-                            am a Professional Web Designer..
+                            🎓 Hajee Mohammad Danesh Science & Technology
+                            University CGPA: 3.496 / 4.00. Focus on Embedded
+                            Systems, Telecom, and DSP.
                           </p>
                         </div>
                         {/* Timeline Item end */}
@@ -139,15 +206,14 @@ const About: NextPage = () => {
                         <div className="timeline-item">
                           <div className="circle-dot" />
                           <h6 className="timeline-date">
-                            <i className="fa fa-calendar" /> 2019 to Present
+                            <i className="fa fa-calendar" /> 2018
                           </h6>
                           <h4 className="timeline-title">
-                            Diploma in Civil Engineering
+                            Higher Secondary Certificate (HSC)
                           </h4>
                           <p className="timeline-text">
-                            From 2019 I started my journey to be a Civil
-                            Engineer on Shyamoli Ideal Polytechnic Institute. It
-                            still Running to Present.
+                            🏫 Mia Jinnah Alam Degree College Science Group.
+                            GPA: 4.33 / 5.00.
                           </p>
                         </div>
                         {/* Timeline Item end */}
@@ -155,15 +221,14 @@ const About: NextPage = () => {
                         <div className="timeline-item">
                           <div className="circle-dot" />
                           <h6 className="timeline-date">
-                            <i className="fa fa-calendar" /> 2014 to 2019
+                            <i className="fa fa-calendar" /> 2016
                           </h6>
                           <h4 className="timeline-title">
-                            Secondary School Certificate
+                            Secondary School Certificate (SSC)
                           </h4>
                           <p className="timeline-text">
-                            In 2019 I passed SSC Exam from Science Group with
-                            GPA- 4.56. My school name was Patgram Anath Bondhu
-                            Govt. High School.
+                            🏫 Garagonj High School Science Group. GPA: 5.00 /
+                            5.00.
                           </p>
                         </div>
                         {/* Timeline Item end */}
@@ -180,13 +245,16 @@ const About: NextPage = () => {
                         <div className="timeline-item">
                           <div className="circle-dot" />
                           <h6 className="timeline-date">
-                            <i className="fa fa-calendar" /> 2019 to Present
+                            <i className="fa fa-calendar" /> Aug - Sept 2025
                           </h6>
-                          <h4 className="timeline-title">Graphics Design</h4>
+                          <h4 className="timeline-title">
+                            Internship (Telecommunications)
+                          </h4>
                           <p className="timeline-text">
-                            From 2018 I am woking on Graphics Design. The
-                            software I use Photoshop, Illustrator for Graphics
-                            design.
+                            💼 Bangladesh Telecommunications Company Limited
+                            (BTCL) Worked with switching systems, MDF/DDF, BTS,
+                            cabling, and GSM network operations. Observed power
+                            plant and ADSL systems.
                           </p>
                         </div>
                         {/* Timeline Item end */}
@@ -194,28 +262,20 @@ const About: NextPage = () => {
                         <div className="timeline-item">
                           <div className="circle-dot" />
                           <h6 className="timeline-date">
-                            <i className="fa fa-calendar" /> 2020 to Present
+                            <i className="fa fa-calendar" /> 2022 - 2024
                           </h6>
-                          <h4 className="timeline-title">Web Design</h4>
+                          <h4 className="timeline-title">
+                            Database & Web Development
+                          </h4>
                           <p className="timeline-text">
-                            Since 2020 I started to learn Coding. I have learn
-                            Html, Css, Sass, JavaScript, Bootstrap. Now I am a
-                            Professional Web Designer..
+                            📜 BCC (ICT Division) & Programming Hero Certified
+                            in MySQL/Oracle/SQL Server and Full Stack Web
+                            Development (MERN).
                           </p>
                         </div>
                         {/* Timeline Item end */}
                         {/* Timeline Item */}
-                        <div className="timeline-item">
-                          <div className="circle-dot" />
-                          <h6 className="timeline-date">
-                            <i className="fa fa-calendar" /> 2020 to Present
-                          </h6>
-                          <h4 className="timeline-title">Wordpress</h4>
-                          <p className="timeline-text">
-                            Since 2020 I started to learn Wordpress. I can
-                            install, Customize, &amp; fix bug on wordpress.{" "}
-                          </p>
-                        </div>
+
                         {/* Timeline Item end */}
                       </div>
                     </div>

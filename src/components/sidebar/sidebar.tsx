@@ -24,7 +24,7 @@ const Sidebar = () => {
       <div className="aside-inner">
         <div className="logo">
           <Link href="/" onClick={handleClose}>
-            Folio
+            AI | Web
           </Link>
         </div>
         <ul className="nav">
@@ -58,11 +58,6 @@ const Sidebar = () => {
             </Link>
           </li>
           <li onClick={handleClose}>
-            <Link href="/blog" className={`${pathUrl == "/blog" && "active"}`}>
-              <i className="fa fa-envelope" /> Blog
-            </Link>
-          </li>
-          <li onClick={handleClose}>
             <Link
               href="/contact"
               className={`${pathUrl == "/contact" && "active"}`}
@@ -72,10 +67,7 @@ const Sidebar = () => {
           </li>
         </ul>
         <div className="copyright">
-          Created with ❤️ By{" "}
-          <a href="http://alsiam.com" target="_blank" rel="noopener noreferrer">
-            Al Siam
-          </a>
+          Created By Arefin Joarder
         </div>
       </div>
     </aside>

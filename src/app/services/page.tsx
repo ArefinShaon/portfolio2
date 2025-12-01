@@ -7,7 +7,7 @@ const Service: NextPage = () => {
   <div className="container">
     <div className="row">
       <div className="section-title padd-15">
-        <h2>Our Services</h2>
+        <h2> Services</h2>
       </div>
     </div>
     <div className="row">
@@ -27,7 +27,7 @@ const Service: NextPage = () => {
         <div className="service-item-inner">
           <div className="icon"><i className="fa fa-laptop" /></div>
           <h4>Custom Web Design</h4>
-          <p>Create a stunning online presence with our custom web design services. Wel will tailor a website that
+          <p>Create a stunning online presence with our custom web design services. We will tailor a website that
             not only
             looks impressive but also delivers a seamless user experience, helping you achieve your online goals.
           </p>
@@ -36,14 +36,13 @@ const Service: NextPage = () => {
       {/* Service Item 2 End */}
       {/* Service Item 3: WordPress */}
       <div className="service-item padd-15">
-        <div className="service-item-inner">
-          <div className="icon"><i className="fa fa-wordpress" /></div>
-          <h4>WordPress Development</h4>
-          <p>Harness the power of WordPress for your website. Our experts will build a feature-rich and scalable
-            WordPress site that empowers you to manage content effortlessly and stay ahead in the digital
-            landscape.</p>
-        </div>
-      </div>
+  <div className="service-item-inner">
+    <div className="icon"><i className="fa fa-microchip" /></div>
+    <h4>Embedded Systems</h4>
+    <p>Design and develop intelligent embedded systems for real-time applications. Our solutions integrate hardware and software seamlessly to deliver high performance, reliability, and efficiency for IoT, automation, and smart devices.</p>
+  </div>
+</div>
+
       {/* Service Item 3 End */}
       {/* Service Item 4: Web Development */}
       <div className="service-item padd-15">
@@ -58,27 +57,15 @@ const Service: NextPage = () => {
       {/* Service Item 4 End */}
       {/* Service Item 5: Video Editing */}
       <div className="service-item padd-15">
-        <div className="service-item-inner">
-          <div className="icon"><i className="fa fa-film" /></div>
-          <h4>Professional Video Editing</h4>
-          <p>Enhance your video content with our professional video editing services. We will transform your raw
-            footage
-            into polished, engaging videos that captivate your audience and convey your message effectively.</p>
-        </div>
-      </div>
+  <div className="service-item-inner">
+    <div className="icon"><i className="fa fa-cogs" /></div>
+    <h4>AI & Machine Learning</h4>
+    <p>Implement AI and ML solutions for image classification, predictive analytics, and automation. Expertise includes TensorFlow, CNNs, attention mechanisms, and real-world application integration with web and embedded platforms.</p>
+  </div>
+</div>
       {/* Service Item 5 End */}
       {/* Service Item 6: SEO Optimization */}
-      <div className="service-item padd-15">
-        <div className="service-item-inner">
-          <div className="icon"><i className="fa fa-rocket" /></div>
-          <h4>SEO Optimization</h4>
-          <p>Boost your online visibility and drive organic traffic to your website with our SEO optimization
-            services.
-            Our experts employ proven strategies to improve your search engine rankings and grow your online
-            presence.
-          </p>
-        </div>
-      </div>
+      
       {/* Service Item 6 End */}
     </div>
   </div>
